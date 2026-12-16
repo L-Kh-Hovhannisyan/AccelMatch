@@ -1,10 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite the corresponding paper and the exact software version used."
-title: AccelMatchPy
+message: "If you use this software, please cite the archived version."
+title: "AccelMatchPy: Adaptive Baseline Constrained Spectral Matching of Earthquake Ground Motions"
 type: software
 authors:
   - family-names: Hovhannisyan
     given-names: Lilya
 version: 0.1.0.dev4
+date-released: 2026-12-16
 license: MIT
+doi: 10.5281/zenodo.25281032
+url: "https://doi.org/10.5281/zenodo.25281032"
 repository-code: "https://github.com/L-Kh-Hovhannisyan/AccelMatch"

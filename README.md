@@ -6,6 +6,8 @@ The library is intended for researchers, engineers and students studying ground 
 
 **Research version** `0.1.0.dev4`
 
+[GitHub release](https://github.com/L-Kh-Hovhannisyan/AccelMatch/releases/tag/v0.1.0.dev4) | [PyPI](https://pypi.org/project/accelmatchpy/0.1.0.dev4/) | [Zenodo DOI](https://doi.org/10.5281/zenodo.25281032)
+
 ## Features
 
 * Absolute acceleration response spectra and pseudo spectral acceleration
@@ -22,13 +24,19 @@ The library is intended for researchers, engineers and students studying ground 
 
 Python 3.10 or later is required. The numerical dependencies are NumPy and SciPy.
 
-From the [repository](https://github.com/L-Kh-Hovhannisyan/AccelMatch), install the source package using pip.
+Install the published research version from PyPI.
+
+```bash
+python -m pip install accelmatchpy==0.1.0.dev4
+```
+
+Alternatively, from the [repository](https://github.com/L-Kh-Hovhannisyan/AccelMatch), install the source package using pip.
 
 ```bash
 python -m pip install .
 ```
 
-Alternatively, install the frozen wheel used in the adaptive validation study.
+To reproduce the historical adaptive validation study, install the frozen wheel retained in the repository.
 
 ```bash
 python -m pip install dist/accelmatchpy-0.1.0.dev4-py3-none-any.whl
@@ -40,7 +48,6 @@ Verify the installation.
 python -c "import accelmatchpy; print(accelmatchpy.__version__)"
 ```
 
-The package has not yet been published to PyPI.
 
 ## Quick start
 
@@ -108,11 +115,21 @@ python -m pytest -q
 python examples/synthetic_matching.py
 ```
 
-The frozen wheel has SHA256 digest
+The release passed continuous integration on Linux, Windows and macOS with Python 3.10, 3.12 and 3.13 (nine successful configurations). The rebuilt public wheel passed 123 local regression tests, both distributions passed Twine validation and installation from PyPI succeeded. See [CI runs](https://github.com/L-Kh-Hovhannisyan/AccelMatch/actions).
+
+The historical frozen wheel used in the adaptive study has SHA256 digest
 
 ```
 7dc058f0fc6cc87001746fa90177d5b07a59ced14dc4ebeae95bcd0143a0c627
 ```
+
+The public wheel distributed through GitHub Release, PyPI and Zenodo has SHA256 digest
+
+```
+d8ca0cc4ee5fc4cb9d69249d44705487b8454bb63d246b72f4b0128b325bb23b
+```
+
+The wheels differ in packaging metadata. Their six Python modules are identical as reported in the release verification. The historical wheel remains available for numerical traceability.
 
 The `validation` directory contains the main adaptive study protocol, record selection, numerical outputs and trajectory feasibility scripts. See [validation instructions](validation/README.md) for details. Original earthquake recordings are not included and must be obtained separately from their respective providers.
 
@@ -124,7 +141,21 @@ Karapetyan, J. K., Hovhannisyan, L. Kh. and Karapetyan, R. K. (2025). Simulated 
 
 ## Citation
 
-Author of AccelMatchPy is Lilya Hovhannisyan. Please cite the exact software version and the accompanying research paper when available. Software citation metadata are provided in `CITATION.cff`. The arXiv identifier and archival DOI have not yet been assigned.
+Hovhannisyan, L. (2026). *AccelMatchPy: Adaptive Baseline Constrained Spectral Matching of Earthquake Ground Motions* (Version 0.1.0.dev4) [Computer software]. Zenodo. [10.5281/zenodo.25281032](https://doi.org/10.5281/zenodo.25281032).
+
+Use the [version DOI](https://doi.org/10.5281/zenodo.25281032) to cite the exact software release. The [concept DOI](https://doi.org/10.5281/zenodo.25281031) identifies the software across versions. Software citation metadata are provided in `CITATION.cff`. Please cite the accompanying research paper when available.
+
+```bibtex
+@software{hovhannisyan2026accelmatchpy,
+  author = {Hovhannisyan, Lilya},
+  title = {{AccelMatchPy}: Adaptive Baseline Constrained Spectral Matching of Earthquake Ground Motions},
+  year = {2026},
+  version = {0.1.0.dev4},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.25281032},
+  url = {https://doi.org/10.5281/zenodo.25281032}
+}
+```
 
 ## Limitations
 
