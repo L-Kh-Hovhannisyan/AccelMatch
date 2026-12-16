@@ -1,0 +1,25 @@
+{
+  "wheel_sha256": "7dc058f0fc6cc87001746fa90177d5b07a59ced14dc4ebeae95bcd0143a0c627",
+  "selection": "4 previously unselected station pairs per event, SHA256 ranking salt dev4-holdout-v1",
+  "methods": [
+    "Local239_31",
+    "Adaptive",
+    "Adaptive_PGD2"
+  ],
+  "grid": 239,
+  "refined_grid": 477,
+  "refined_time_substeps": 4,
+  "period_range": [
+    0.2,
+    4
+  ],
+  "ag": 3,
+  "soil": "A",
+  "damping": 0.05,
+  "spectrum": "sa",
+  "budget": 32,
+  "tolerance": 0.1,
+  "local_tolerance": 0.2,
+  "pgd_cap": 2,
+  "limitation": "new station-event records, same four events, no event-independent confirmation"
+}

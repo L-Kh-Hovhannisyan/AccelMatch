@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the corresponding paper and the exact software version used."
+title: AccelMatchPy
+type: software
+authors:
+  - family-names: Hovhannisyan
+    given-names: Lilya
+version: 0.1.0.dev4
+license: MIT
+repository-code: "https://github.com/L-Kh-Hovhannisyan/AccelMatch"

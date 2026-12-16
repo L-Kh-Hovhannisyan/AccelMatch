@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "accelmatchpy"
+version = "0.1.0.dev4"
+description = "Research prototype for ground-motion spectral matching"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["earthquake", "accelerogram", "response spectrum", "spectral matching"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+[project.urls]
+Repository = "https://github.com/L-Kh-Hovhannisyan/AccelMatch"
+Issues = "https://github.com/L-Kh-Hovhannisyan/AccelMatch/issues"
+[project.optional-dependencies]
+app = ["streamlit>=1.35", "matplotlib>=3.7"]
+test = ["pytest>=7"]
+benchmark = ["numba", "pandas"]
+[tool.setuptools.packages.find]
+where = ["src"]

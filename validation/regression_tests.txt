@@ -1,0 +1,10 @@
+Final repository verification
+Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, pytest 9.0.2
+Source tree: 123 passed
+Frozen wheel installed with pip into a separate target: 123 passed
+Wheel rebuilt from the repository and installed with pip: 123 passed
+Synthetic quick start: executed successfully
+One held-out record, two targets, three methods: six archived numerical conditions reproduced within rtol 1e-9 and atol 1e-10
+All six numerical modules are byte-identical to the frozen wheel.
+The 192 and 320 archived result tables are preserved.
+Full benchmark rerun, cross-platform CI, licensing clearance and external MATLAB/REQPY execution are not claimed.
